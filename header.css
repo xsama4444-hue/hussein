@@ -1,0 +1,122 @@
+.header {
+     width: 100%;
+     height: 60px;
+     display: flex;
+     flex-direction: row;
+     justify-content: space-between;
+     position:fixed ;
+     z-index: 100;
+     
+     top : 0 ;
+     left: 0 ;
+     right:0 ;
+     
+     background-color: white;
+     border-bottom-width: 1 px;
+     border-bottom-style: solid;
+     border-bottom-color: rgb(237, 234, 234);
+    
+}
+
+.left-section{
+     
+    display: flex;
+    align-items: center;
+
+
+    
+}
+
+.middle-section{
+    width: 400px;
+    display: flex;
+    align-items: center;
+    
+    
+}
+.right-section{
+    width: 200px ;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 10px;
+
+
+}
+.icon-menu{
+   height: 24px;
+   margin-left: 24px;
+   margin-right:24px ;
+
+}
+.icon-youtube{
+
+    height: 20px ;
+}
+.search-bar{
+
+    flex : 1;
+    height: 40px ;
+    padding-left: 12px;
+    font-size: 15px;
+    border-color: rgb(214, 214, 214);
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 2px ;
+    box-shadow: inset 1px 2px 3px 
+    rgba(0, 0, 0, 0.09);
+    width: 0;
+    
+}
+.search-bar::placeholder {
+    font-family: Roboto ,arial ;
+    font-size: 16px;
+
+}
+.search-button{
+    height:40px ;
+    width: 50px;
+    margin-left: -1px ;
+    margin-right: 10px;
+    border-color: rgb(214, 214, 214) ;
+    border-style: solid;
+    
+
+    
+}
+.voice-search-button{
+    border: none ;
+    border-radius: 20px ;
+    height: 40px;
+    width: 40px;
+}
+.not-icon{
+    height: 24px;
+}
+.not-icon-cont{
+    position: relative;
+}
+.not-icon-abs{
+    position: absolute;
+    top: -5px;;
+    right: 0;
+    background-color: red;
+    color: white;
+    font-family: roboto ,arial ;
+    font-size: 12px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    padding-right: 4px;
+    padding-left: 4px;
+    border-radius: 50%;
+}
+.my-channel{
+    height: 32px; ;
+
+}
+.youtube-apps{
+    height: 24px;
+}
+.upload-icon{
+    height: 24px;
+}

@@ -1,0 +1,97 @@
+ 
+
+            
+            .thumbnail {
+                width: 300px;
+            
+    
+            }
+        
+            .video-preview {
+                width: 300px;
+            
+            
+            
+            }
+            .video-title {
+                margin-top: 0px;
+                font-size: 14px;
+                font-weight: bold;
+                line-height: 20px;
+                margin-bottom: 7px;
+            }
+            .channel-picture {
+            
+                BACKGROUND-COLOR: white;
+            }
+            .video-info {
+            
+            
+                BACKGROUND-COLOR: white;
+                margin-bottom: 10px;
+            
+            
+            }
+            .video-author {
+                font-size: 14px;
+                color: rgb(116, 116, 116);
+            }
+            .video-stats {
+                font-size: 14px;
+                color: rgb(116, 116, 116);
+            }
+            .profile-pic {
+                width: 40px;
+                border-radius: 50px;
+            }
+            .thumbnail-h {
+                margin-bottom: 12px;
+                position: relative;
+                
+            }
+
+            .video-info-grid {
+                display: grid;
+                grid-template-columns: 50px 1fr;
+            }
+            .video-grid {
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr 1fr;
+            }
+            .video-time{
+                background-color: black;
+                color: white;
+                position: absolute;
+                bottom: 6;
+                right: 5;
+                
+                font-family: Roboto , arial;
+                font-size: 12px;
+                font-weight: 700px;
+                padding-bottom: 5px ;
+                padding-top: 5px ;
+                padding-right: 3px ;
+                padding-left: 3px ;
+            }
+
+            .siber{
+                position: fixed;
+                z-index: 1000;
+                background-color: white;
+                left: 0;
+                bottom: 0;
+                top: 60px ;
+                right: 1380px;
+            }
+            .sibe-link{
+              
+                height: 170px;
+                
+            }
+            .sibe-link:hover{
+                background-color: lightgray;
+
+            }
+                
+                
+           

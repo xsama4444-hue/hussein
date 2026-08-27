@@ -1,0 +1,34 @@
+ .subscribe-btn {
+        background-color: rgb(200, 0, 0);
+        color: white;
+        border: none;
+        height: 35px;
+        width: 109px;
+        border-radius: 2px;
+        cursor: pointer;
+        margin-right: 8px;
+        transition: background-color 1s,
+        color 1s;
+        box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.9);
+    }
+    .subscribe-btn:hover {
+        opacity: 0.5;
+    }
+    .subscribe-btn:active {
+        opacity: 0.8;
+        
+    }
+    .JOIN-btn {
+        
+        color: rgb(41, 118, 211);
+        border-color: rgb(41, 118, 211);
+        background-color: white;
+        border-style: solid;
+        border-width: 1px;
+        height: 35px;
+        width: 62px;
+        border-radius: 2px;
+        cursor: pointer;
+        box-shadow: 0px 0px 5px blue;
+        transition: background-color 1s,;
+    }
